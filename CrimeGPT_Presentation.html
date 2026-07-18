@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CrimeGPT Pitch</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/night.min.css" id="theme">
+  <style>
+    .reveal h1, .reveal h2, .reveal h3 {
+      font-family: 'Arial', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #E2E8F0;
+    }
+    .reveal h1 { font-size: 2.2em; color: #3B82F6; }
+    .reveal h2 { color: #3B82F6; font-size: 1.6em; margin-bottom: 20px;}
+    .reveal ul { font-size: 0.75em; line-height: 1.6; }
+    .reveal li { margin-bottom: 15px; }
+    .highlight { color: #10B981; font-weight: bold; }
+    .muted { color: #94A3B8; font-size: 0.6em; }
+    .box { border: 2px solid #3B82F6; padding: 20px; border-radius: 10px; background: rgba(59,130,246,0.1); }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1 -->
+      <section>
+        <h1>Crime<span style="color:white">GPT</span></h1>
+        <h3>AI-Powered Legal Intelligence</h3>
+        <p class="muted" style="margin-top: 40px;">Kanad S.H.I.E.L.D. Cybersecurity Hackathon 2026</p>
+      </section>
+
+      <!-- Slide 2 -->
+      <section>
+        <h2>The Core Problem</h2>
+        <div class="box">
+          <ul>
+            <li><span class="highlight">Time-Consuming:</span> Officers spend up to 40% of their shift on manual FIR drafting rather than active policing.</li>
+            <li><span class="highlight">The BNS Transition:</span> India transitioned to the Bharatiya Nyaya Sanhita (BNS) 2023. Memorizing and applying new sections is a massive cognitive burden.</li>
+            <li><span class="highlight">Incomplete Evidence:</span> Critical details or digital evidence requirements are often missed during initial data entry.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Slide 3 -->
+      <section>
+        <h2>The Impact</h2>
+        <ul>
+          <li><strong>Errors in FIRs:</strong> Incorrect legal sections can severely weaken cases in court.</li>
+          <li><strong>Slow Response Times:</strong> Administrative bottlenecks delay the start of actual investigations.</li>
+          <li><strong>Officer Burnout:</strong> Administrative fatigue reduces effectiveness in the field.</li>
+        </ul>
+      </section>
+
+      <!-- Slide 4 -->
+      <section>
+        <h2>The Solution: CrimeGPT</h2>
+        <p style="font-size: 0.9em; text-align: left; margin-top: 30px;">
+          An AI-powered legal assistant built specifically for the Indian Police Department.
+        </p>
+        <ul style="margin-top: 20px;">
+          <li>Converts raw, unstructured incident details into formal, legally precise reports.</li>
+          <li>Acts as a real-time copilot for BNS 2023 compliance.</li>
+          <li>Runs locally or securely via API, ensuring data privacy.</li>
+        </ul>
+      </section>
+
+      <!-- Slide 5 -->
+      <section>
+        <h2>How It Works</h2>
+        <ol style="font-size: 0.75em; line-height: 1.8;">
+          <li><strong>Input:</strong> Officer enters basic facts (Who, What, When, Where).</li>
+          <li><strong>AI Analysis:</strong> CrimeGPT analyzes the narrative using advanced LLMs (Gemini).</li>
+          <li><strong>Legal Mapping:</strong> Automatically maps the crime to exact BNS 2023 sections.</li>
+          <li><strong>Output:</strong> Generates a formal FIR draft and an investigation checklist.</li>
+        </ol>
+      </section>
+
+      <!-- Slide 6 -->
+      <section>
+        <h2>Key Innovations</h2>
+        <div class="box">
+          <ul>
+            <li><strong>Automated FIR Drafting:</strong> Uses official third-person legal tone automatically.</li>
+            <li><strong>Smart Evidence Checklists:</strong> Generates custom step-by-step checklists based on the specific crime type.</li>
+            <li><strong>Missing Information Flags:</strong> AI proactively warns the officer if critical data is missing before filing.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Slide 7 -->
+      <section>
+        <h2>Vision & Future Scope</h2>
+        <ul>
+          <li><strong>Phase 1:</strong> Desktop rollout at local police stations for FIR automation.</li>
+          <li><strong>Phase 2:</strong> Voice-to-text integration for officers in the field via mobile app.</li>
+          <li><strong>Phase 3:</strong> Integration with the national CCTNS database.</li>
+        </ul>
+      </section>
+
+      <!-- Slide 8 -->
+      <section>
+        <h1>Thank You</h1>
+        <p>Empowering officers with AI to serve and protect.</p>
+        <p class="muted" style="margin-top: 50px;">Open for Questions</p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      transition: 'fade',
+      controls: true,
+      progress: true
+    });
+  </script>
+</body>
+</html>
